@@ -1,0 +1,24 @@
+STARFANTASY PLAYER LICENCE
+
+You may download, install and play Starfantasy for free, for your own use. You may record, stream and share
+screenshots and videos of the game.
+
+You may not:
+- take models, textures, sounds, fonts, code or other content out of the game, or use them anywhere else
+- sell the game, or share changed copies of it
+- use the game to harm other players or the realm
+
+The game is a test version. It can change, lose progress or stop working at any time.
+
+The game contains content from other makers, used under licence. They are named in the game's credits. That content is
+licensed to you only as a part of this game, in the form it comes in. Parts that carry their own open licence (listed in
+the credits) stay under that licence.
+
+Starfantasy uses the Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the
+United States of America and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+You may not take the engine technology out of the game or use it in other products.
+
+THE GAME, INCLUDING THE UNREAL ENGINE TECHNOLOGY AND ALL OTHER THIRD-PARTY CONTENT IN IT, IS PROVIDED "AS IS" AND "AS
+AVAILABLE", WITH ALL FAULTS. AS FAR AS THE LAW ALLOWS, THE MAKERS OF STARFANTASY, EPIC GAMES, INC. AND THE OTHER
+LICENSORS GIVE NO REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, AND ACCEPT NO LIABILITY FOR
+ANY LOSS OR DAMAGE FROM USING IT.
